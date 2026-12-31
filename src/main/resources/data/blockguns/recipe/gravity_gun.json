@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["IXI", "IRI", " I "], "key": {"I": "minecraft:iron_ingot", "R": "minecraft:redstone", "X": "minecraft:ender_pearl"}, "result": {"id": "blockguns:gravity_gun"}}
